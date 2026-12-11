@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Ali%20Koaik&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=42" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=Aspiring+Front-End+Developer;42+Beirut+Cadet+%7C+CS+Student;Turning+code+into+art+%E2%9C%A8;Always+learning%2C+never+settling" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=Front-End+Developer;42+Beirut+Cadet+%7C+CS+Student;Turning+code+into+art+%E2%9C%A8;Always+learning%2C+never+settling" alt="Typing SVG" />
 </a>
 
 </div>
@@ -18,10 +18,10 @@ $ cat ~/about.txt
 
 ```yaml
 name:        Ali Koaik
-role:        Aspiring Front-End Developer
+role:        Front-End Developer
 education:   Computer Science Student @ 42 Beirut
 location:    Beirut, Lebanon
-currently:   Mastering the fundamentals — one project at a time
+currently:   Working on several projects at a time
 fueled_by:   Curiosity and clean syntax
 ```
 
